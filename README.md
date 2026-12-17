@@ -57,7 +57,7 @@ The primary records cover product-level sales and inventory movements. The sales
 
 ### 1. Demand trends
 
-![Actual daily demand and seven-day moving average](visualizations/demand-trends.png)
+![Actual daily demand and seven-day moving average](Visualizations/demand-trends.png)
 
 | Period | Units sold | Revenue |
 |:--|--:|--:|
@@ -70,7 +70,7 @@ February recorded the highest volume. Demand declined during the second half of 
 
 ### 2. Demand forecasting
 
-![Actual versus forecasted demand during the 14-day holdout](visualizations/demand-forecasting.png)
+![Actual versus forecasted demand during the 14-day holdout](Visualizations/demand-forecasting.png)
 
 | Forecasting method | MAE (units) ↓ | RMSE (units) ↓ | MAPE ↓ |
 |:--|--:|--:|--:|
@@ -81,19 +81,19 @@ Simple exponential smoothing had lower error on the reported holdout and was sel
 
 ### 3. Revenue and pricing insights
 
-![Product-wise sales revenue from Power BI](visualizations/revenue-analysis.png)
+![Product-wise sales revenue from Power BI](Visualizations/revenue-analysis.png)
 
 Product-level revenue varies with both sales quantity and selling price. The analysis distinguishes high-volume items from high-revenue items so that replenishment decisions do not depend on either measure alone. The project does not establish a causal pricing effect or a validated optimal price.
 
 ### 4. ABC inventory analysis
 
-![ABC and Pareto analysis of product revenue](visualizations/abc-analysis.png)
+![ABC and Pareto analysis of product revenue](Visualizations/abc-analysis.png)
 
 Eight A-class products contributed approximately **77.99% of total revenue**. The study recommends more frequent review of these items while maintaining appropriate controls for B- and C-class products.
 
 ### 5. Inventory depletion and replenishment
 
-![Closing inventory levels and zero-stock instances](visualizations/inventory-depletion.png)
+![Closing inventory levels and zero-stock instances](Visualizations/inventory-depletion.png)
 
 The final report identifies 10 zero-closing-stock days for Reynolds Ball Pen and four for Classmate Notebook A4. Using EOQ, safety stock and ROP, the study develops product-specific replenishment suggestions. For example, scenario reorder points for these two items are approximately 52 and 26 units, respectively.
 
@@ -115,11 +115,11 @@ The original proposal includes a work breakdown structure and a planned Gantt ti
 
 ### Work breakdown structure
 
-![Project work breakdown structure](project-planning/work-breakdown-structure.webp)
+![Project work breakdown structure](Project%20Planning/work-breakdown-structure.webp)
 
 ### Original planned timeline
 
-![Original 2025 project Gantt chart](project-planning/gantt-chart.webp)
+![Original 2025 project Gantt chart](Project%20Planning/gantt-chart.webp)
 
 </details>
 
@@ -127,8 +127,8 @@ The original proposal includes a work breakdown structure and a planned Gantt ti
 <summary>View selected fieldwork photographs</summary>
 
 <p align="center">
-  <img src="assets/store-front.webp" alt="Storefront signage from the fieldwork" width="420" />
-  <img src="assets/store-interior.webp" alt="Stationery product shelving" width="230" />
+  <img src="Assets/store-front.webp" alt="Storefront signage from the fieldwork" width="420" />
+  <img src="Assets/store-interior.webp" alt="Stationery product shelving" width="230" />
 </p>
 
 The storefront image is cropped from an original fieldwork photograph; the interior shows the range of stationery products. Identifiable portraits, signed documents, payment QR codes and customer invoices are excluded from this package.
@@ -140,21 +140,25 @@ The storefront image is cropped from an original fieldwork photograph; the inter
 ```text
 business-data-management/
 ├── README.md
-├── visualizations/
+├── Dashboard/
+├── Data/
+├── Presentation/
+├── Reports/
+├── Visualizations/
 │   ├── demand-trends.png
 │   ├── inventory-depletion.png
 │   ├── revenue-analysis.png
 │   ├── abc-analysis.png
 │   └── demand-forecasting.png
-├── project-planning/
+├── Project Planning/
 │   ├── gantt-chart.webp
 │   └── work-breakdown-structure.webp
-└── assets/
+└── Assets/
     ├── store-front.webp
     └── store-interior.webp
 ```
 
-The PNGs are original chart exports from the project archive, not newly simulated results. This package showcases the case study through selected visuals and a project summary; it does not include the original workbook, Power BI model, raw records or complete academic reports. Those may be added separately only after reviewing publication permissions and removing confidential information.
+The PNGs are original chart exports from the project archive, not newly simulated results. The repository includes dedicated folders for the dashboard, data, presentation and reports. Original workbooks, Power BI models, raw records and complete academic reports should be shared only after reviewing publication permissions and removing confidential information.
 
 ## Limitations
 
